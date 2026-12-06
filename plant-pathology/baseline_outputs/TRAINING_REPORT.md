@@ -10,7 +10,7 @@
 - **Test Samples**: 2795
 - **Batch Size**: 32
 - **Epochs**: 15
-- **Initial Learning Rate**: 0.001
+- **Initial Learning Rate**: 0.0003
 - **Optimizer**: AdamW (weight_decay=0.0001)
 - **Scheduler**: ReduceLROnPlateau (patience=3, factor=0.1)
 - **Device**: cuda
@@ -18,46 +18,46 @@
 ## Training Results
 
 ### Best Model
-- **Best Epoch**: 14
-- **Validation Loss**: 0.0697
-- **Validation Accuracy**: 0.9443
-- **Validation F1**: 0.8171535178398105
+- **Best Epoch**: 15
+- **Validation Loss**: 0.0730
+- **Validation Accuracy**: 0.9502
+- **Validation F1**: 0.815431230523259
 
 ### Final Training Metrics
-- **Training Loss**: 0.0812
-- **Training Accuracy**: 0.9353
-- **Training F1**: 0.7817
-- **Validation Loss**: 0.0697
-- **Validation Accuracy**: 0.9443
-- **Validation F1**: 0.8172
+- **Training Loss**: 0.0782
+- **Training Accuracy**: 0.9370
+- **Training F1**: 0.7857
+- **Validation Loss**: 0.0730
+- **Validation Accuracy**: 0.9502
+- **Validation F1**: 0.8154
 
 ## Test Set Performance
 
 ### Baseline (Default Threshold = 0.5)
-- **Exact Match Accuracy**: 0.9448
-- **Macro F1**: 0.8220
-- **Micro F1**: 0.8285
-- **Macro Precision**: 0.9270
-- **Macro Recall**: 0.7416
+- **Exact Match Accuracy**: 0.9462
+- **Macro F1**: 0.8115
+- **Micro F1**: 0.8364
+- **Macro Precision**: 0.9173
+- **Macro Recall**: 0.7365
 
 ### After Threshold Optimization
 Optimal Thresholds:
-- **complex**: 0.31
-- **frog_eye_leaf_spot**: 0.25
-- **healthy**: 0.23
-- **powdery_mildew**: 0.25
-- **rust**: 0.29
-- **scab**: 0.15
+- **complex**: 0.17
+- **frog_eye_leaf_spot**: 0.23
+- **healthy**: 0.37
+- **powdery_mildew**: 0.31
+- **rust**: 0.33
+- **scab**: 0.25
 
 
 Performance:
-- **Exact Match Accuracy**: 0.8011 (Δ -0.1437)
-- **Macro F1**: 0.8556 (Δ +0.0336)
-- **Micro F1**: 0.8625 (Δ +0.0339)
+- **Exact Match Accuracy**: 0.8007 (Δ -0.1455)
+- **Macro F1**: 0.8506 (Δ +0.0391)
+- **Micro F1**: 0.8611 (Δ +0.0247)
 
 ## Key Insights
 
-1. **Threshold Optimization Impact**: Class-specific thresholds improve macro-F1 by 4.09%
+1. **Threshold Optimization Impact**: Class-specific thresholds improve macro-F1 by 4.82%
 
 2. **Model Strengths**: Lightweight (3.5M params), fast training, competitive performance
 
