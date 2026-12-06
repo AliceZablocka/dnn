@@ -27,7 +27,7 @@ DEFAULT_HPARAMS = {
     'batch_size': 32,
     'num_workers': 2,       # ustaw 0, jeśli DataLoader się wiesza
     'num_epochs': 15,        # for training 15
-    'learning_rate': 1e-3,
+    'learning_rate': 3e-4, #  decrease the learning rate
     'weight_decay': 1e-4,
     'patience': 3,
     'dropout': 0.5,
