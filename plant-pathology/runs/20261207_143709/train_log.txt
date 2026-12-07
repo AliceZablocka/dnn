@@ -1,0 +1,303 @@
+2026-12-07 14:37:10,204 | INFO | Run dir: C:\Users\tomek\PycharmProjects\dnn\plant-pathology\runs\20261207_143709
+2026-12-07 14:37:10,204 | INFO | HPARAMS {"batch_size": 32, "num_workers": 2, "num_epochs": 30, "learning_rate": 0.0003, "weight_decay": 0.0001, "patience": 3, "dropout": 0.5, "seed": 42, "input_size": "224x224", "device": "cuda", "optimizer": "AdamW", "scheduler": "ReduceLROnPlateau", "loss": "BCEWithLogitsLoss(pos_weight)"}
+2026-12-07 14:37:21,248 | INFO | epoch 1 | batch 1/408 | loss 0.6527
+2026-12-07 14:38:31,241 | INFO | epoch 1 | batch 51/408 | loss 0.2265
+2026-12-07 14:39:36,131 | INFO | epoch 1 | batch 101/408 | loss 0.2446
+2026-12-07 14:40:41,473 | INFO | epoch 1 | batch 151/408 | loss 0.2334
+2026-12-07 14:41:46,669 | INFO | epoch 1 | batch 201/408 | loss 0.2252
+2026-12-07 14:42:55,945 | INFO | epoch 1 | batch 251/408 | loss 0.2313
+2026-12-07 14:44:01,156 | INFO | epoch 1 | batch 301/408 | loss 0.2493
+2026-12-07 14:45:05,321 | INFO | epoch 1 | batch 351/408 | loss 0.1866
+2026-12-07 14:46:16,081 | INFO | epoch 1 | batch 401/408 | loss 0.1741
+2026-12-07 14:48:12,271 | INFO | EPOCH 1 | train loss 0.2132 acc 0.8216 f1 0.1210 | val loss 0.1670 acc 0.8354 f1 0.2364 | lr 3.00e-04
+2026-12-07 14:48:19,641 | INFO | epoch 2 | batch 1/408 | loss 0.2163
+2026-12-07 14:49:20,404 | INFO | epoch 2 | batch 51/408 | loss 0.1424
+2026-12-07 14:50:22,704 | INFO | epoch 2 | batch 101/408 | loss 0.2188
+2026-12-07 14:51:28,266 | INFO | epoch 2 | batch 151/408 | loss 0.1365
+2026-12-07 14:52:31,746 | INFO | epoch 2 | batch 201/408 | loss 0.1753
+2026-12-07 14:53:35,395 | INFO | epoch 2 | batch 251/408 | loss 0.1732
+2026-12-07 14:54:39,150 | INFO | epoch 2 | batch 301/408 | loss 0.1989
+2026-12-07 14:55:44,920 | INFO | epoch 2 | batch 351/408 | loss 0.1522
+2026-12-07 14:56:48,656 | INFO | epoch 2 | batch 401/408 | loss 0.1292
+2026-12-07 14:58:40,549 | INFO | EPOCH 2 | train loss 0.1603 acc 0.8462 f1 0.3614 | val loss 0.1504 acc 0.8625 f1 0.4130 | lr 3.00e-04
+2026-12-07 14:58:49,835 | INFO | epoch 3 | batch 1/408 | loss 0.1297
+2026-12-07 15:00:05,148 | INFO | epoch 3 | batch 51/408 | loss 0.1429
+2026-12-07 15:01:20,776 | INFO | epoch 3 | batch 101/408 | loss 0.1592
+2026-12-07 15:02:30,191 | INFO | epoch 3 | batch 151/408 | loss 0.1538
+2026-12-07 15:03:35,918 | INFO | epoch 3 | batch 201/408 | loss 0.1139
+2026-12-07 15:04:41,755 | INFO | epoch 3 | batch 251/408 | loss 0.1448
+2026-12-07 15:05:47,715 | INFO | epoch 3 | batch 301/408 | loss 0.1086
+2026-12-07 15:06:51,987 | INFO | epoch 3 | batch 351/408 | loss 0.1574
+2026-12-07 15:07:56,078 | INFO | epoch 3 | batch 401/408 | loss 0.1196
+2026-12-07 15:09:43,873 | INFO | EPOCH 3 | train loss 0.1310 acc 0.8794 f1 0.5548 | val loss 0.1131 acc 0.9078 f1 0.6903 | lr 3.00e-04
+2026-12-07 15:09:51,012 | INFO | epoch 4 | batch 1/408 | loss 0.1178
+2026-12-07 15:10:53,539 | INFO | epoch 4 | batch 51/408 | loss 0.1060
+2026-12-07 15:11:55,494 | INFO | epoch 4 | batch 101/408 | loss 0.1202
+2026-12-07 15:13:00,183 | INFO | epoch 4 | batch 151/408 | loss 0.1057
+2026-12-07 15:14:02,306 | INFO | epoch 4 | batch 201/408 | loss 0.1521
+2026-12-07 15:15:06,014 | INFO | epoch 4 | batch 251/408 | loss 0.0847
+2026-12-07 15:16:07,895 | INFO | epoch 4 | batch 301/408 | loss 0.0853
+2026-12-07 15:17:10,300 | INFO | epoch 4 | batch 351/408 | loss 0.1350
+2026-12-07 15:18:14,889 | INFO | epoch 4 | batch 401/408 | loss 0.1250
+2026-12-07 15:19:59,280 | INFO | EPOCH 4 | train loss 0.1157 acc 0.9006 f1 0.6449 | val loss 0.1016 acc 0.9171 f1 0.7106 | lr 3.00e-04
+2026-12-07 15:20:06,613 | INFO | epoch 5 | batch 1/408 | loss 0.1027
+2026-12-07 15:21:08,969 | INFO | epoch 5 | batch 51/408 | loss 0.1118
+2026-12-07 15:22:11,346 | INFO | epoch 5 | batch 101/408 | loss 0.0837
+2026-12-07 15:23:15,944 | INFO | epoch 5 | batch 151/408 | loss 0.1445
+2026-12-07 15:24:17,439 | INFO | epoch 5 | batch 201/408 | loss 0.1186
+2026-12-07 15:25:19,899 | INFO | epoch 5 | batch 251/408 | loss 0.0997
+2026-12-07 15:26:22,183 | INFO | epoch 5 | batch 301/408 | loss 0.0867
+2026-12-07 15:27:27,944 | INFO | epoch 5 | batch 351/408 | loss 0.1234
+2026-12-07 15:28:30,952 | INFO | epoch 5 | batch 401/408 | loss 0.0846
+2026-12-07 15:30:17,509 | INFO | EPOCH 5 | train loss 0.1085 acc 0.9093 f1 0.6808 | val loss 0.0937 acc 0.9249 f1 0.7300 | lr 3.00e-04
+2026-12-07 15:30:24,812 | INFO | epoch 6 | batch 1/408 | loss 0.0877
+2026-12-07 15:31:28,702 | INFO | epoch 6 | batch 51/408 | loss 0.1538
+2026-12-07 15:32:30,931 | INFO | epoch 6 | batch 101/408 | loss 0.0785
+2026-12-07 15:33:32,955 | INFO | epoch 6 | batch 151/408 | loss 0.1221
+2026-12-07 15:34:35,062 | INFO | epoch 6 | batch 201/408 | loss 0.1004
+2026-12-07 15:35:37,807 | INFO | epoch 6 | batch 251/408 | loss 0.1088
+2026-12-07 15:36:39,426 | INFO | epoch 6 | batch 301/408 | loss 0.0663
+2026-12-07 15:37:44,473 | INFO | epoch 6 | batch 351/408 | loss 0.0783
+2026-12-07 15:38:46,807 | INFO | epoch 6 | batch 401/408 | loss 0.0855
+2026-12-07 15:40:32,615 | INFO | EPOCH 6 | train loss 0.1032 acc 0.9144 f1 0.6997 | val loss 0.0841 acc 0.9278 f1 0.7528 | lr 3.00e-04
+2026-12-07 15:40:39,999 | INFO | epoch 7 | batch 1/408 | loss 0.0518
+2026-12-07 15:41:43,452 | INFO | epoch 7 | batch 51/408 | loss 0.1166
+2026-12-07 15:42:46,811 | INFO | epoch 7 | batch 101/408 | loss 0.0827
+2026-12-07 15:43:49,137 | INFO | epoch 7 | batch 151/408 | loss 0.1870
+2026-12-07 15:44:54,331 | INFO | epoch 7 | batch 201/408 | loss 0.0997
+2026-12-07 15:45:57,830 | INFO | epoch 7 | batch 251/408 | loss 0.0838
+2026-12-07 15:47:01,495 | INFO | epoch 7 | batch 301/408 | loss 0.0590
+2026-12-07 15:48:03,888 | INFO | epoch 7 | batch 351/408 | loss 0.1133
+2026-12-07 15:49:06,451 | INFO | epoch 7 | batch 401/408 | loss 0.1159
+2026-12-07 15:50:53,823 | INFO | EPOCH 7 | train loss 0.0956 acc 0.9222 f1 0.7344 | val loss 0.0848 acc 0.9294 f1 0.7565 | lr 3.00e-04
+2026-12-07 15:51:03,802 | INFO | epoch 8 | batch 1/408 | loss 0.0963
+2026-12-07 15:52:05,946 | INFO | epoch 8 | batch 51/408 | loss 0.0698
+2026-12-07 15:53:08,355 | INFO | epoch 8 | batch 101/408 | loss 0.1019
+2026-12-07 15:54:10,855 | INFO | epoch 8 | batch 151/408 | loss 0.0637
+2026-12-07 15:55:16,157 | INFO | epoch 8 | batch 201/408 | loss 0.0638
+2026-12-07 15:56:18,711 | INFO | epoch 8 | batch 251/408 | loss 0.0889
+2026-12-07 15:57:21,114 | INFO | epoch 8 | batch 301/408 | loss 0.0475
+2026-12-07 15:58:23,867 | INFO | epoch 8 | batch 351/408 | loss 0.1220
+2026-12-07 15:59:26,242 | INFO | epoch 8 | batch 401/408 | loss 0.0717
+2026-12-07 16:01:12,872 | INFO | EPOCH 8 | train loss 0.0938 acc 0.9242 f1 0.7396 | val loss 0.0836 acc 0.9392 f1 0.7718 | lr 3.00e-04
+2026-12-07 16:01:20,201 | INFO | epoch 9 | batch 1/408 | loss 0.1140
+2026-12-07 16:02:23,627 | INFO | epoch 9 | batch 51/408 | loss 0.0509
+2026-12-07 16:03:25,922 | INFO | epoch 9 | batch 101/408 | loss 0.1090
+2026-12-07 16:04:30,740 | INFO | epoch 9 | batch 151/408 | loss 0.1121
+2026-12-07 16:05:32,917 | INFO | epoch 9 | batch 201/408 | loss 0.0975
+2026-12-07 16:06:34,625 | INFO | epoch 9 | batch 251/408 | loss 0.0875
+2026-12-07 16:07:36,917 | INFO | epoch 9 | batch 301/408 | loss 0.0648
+2026-12-07 16:08:39,420 | INFO | epoch 9 | batch 351/408 | loss 0.1451
+2026-12-07 16:09:40,893 | INFO | epoch 9 | batch 401/408 | loss 0.1092
+2026-12-07 16:11:28,423 | INFO | EPOCH 9 | train loss 0.0895 acc 0.9277 f1 0.7511 | val loss 0.0852 acc 0.9344 f1 0.7668 | lr 3.00e-04
+2026-12-07 16:11:35,799 | INFO | epoch 10 | batch 1/408 | loss 0.0655
+2026-12-07 16:12:37,127 | INFO | epoch 10 | batch 51/408 | loss 0.1037
+2026-12-07 16:13:39,574 | INFO | epoch 10 | batch 101/408 | loss 0.1033
+2026-12-07 16:14:41,710 | INFO | epoch 10 | batch 151/408 | loss 0.0813
+2026-12-07 16:15:46,352 | INFO | epoch 10 | batch 201/408 | loss 0.0706
+2026-12-07 16:16:47,962 | INFO | epoch 10 | batch 251/408 | loss 0.0998
+2026-12-07 16:17:49,475 | INFO | epoch 10 | batch 301/408 | loss 0.1228
+2026-12-07 16:18:51,709 | INFO | epoch 10 | batch 351/408 | loss 0.1385
+2026-12-07 16:19:53,427 | INFO | epoch 10 | batch 401/408 | loss 0.0692
+2026-12-07 16:21:42,191 | INFO | EPOCH 10 | train loss 0.0860 acc 0.9305 f1 0.7632 | val loss 0.0728 acc 0.9416 f1 0.7947 | lr 3.00e-04
+2026-12-07 16:21:49,593 | INFO | epoch 11 | batch 1/408 | loss 0.1120
+2026-12-07 16:22:51,003 | INFO | epoch 11 | batch 51/408 | loss 0.0972
+2026-12-07 16:23:52,962 | INFO | epoch 11 | batch 101/408 | loss 0.0782
+2026-12-07 16:24:54,892 | INFO | epoch 11 | batch 151/408 | loss 0.0678
+2026-12-07 16:25:57,650 | INFO | epoch 11 | batch 201/408 | loss 0.0966
+2026-12-07 16:27:02,900 | INFO | epoch 11 | batch 251/408 | loss 0.0872
+2026-12-07 16:28:05,280 | INFO | epoch 11 | batch 301/408 | loss 0.1392
+2026-12-07 16:29:06,501 | INFO | epoch 11 | batch 351/408 | loss 0.0412
+2026-12-07 16:30:08,835 | INFO | epoch 11 | batch 401/408 | loss 0.0897
+2026-12-07 16:31:55,938 | INFO | EPOCH 11 | train loss 0.0854 acc 0.9312 f1 0.7644 | val loss 0.0801 acc 0.9363 f1 0.7912 | lr 3.00e-04
+2026-12-07 16:32:06,196 | INFO | epoch 12 | batch 1/408 | loss 0.0589
+2026-12-07 16:33:07,515 | INFO | epoch 12 | batch 51/408 | loss 0.0461
+2026-12-07 16:34:09,382 | INFO | epoch 12 | batch 101/408 | loss 0.0592
+2026-12-07 16:35:10,922 | INFO | epoch 12 | batch 151/408 | loss 0.0605
+2026-12-07 16:36:15,545 | INFO | epoch 12 | batch 201/408 | loss 0.1215
+2026-12-07 16:37:17,088 | INFO | epoch 12 | batch 251/408 | loss 0.0736
+2026-12-07 16:38:18,864 | INFO | epoch 12 | batch 301/408 | loss 0.1557
+2026-12-07 16:39:20,680 | INFO | epoch 12 | batch 351/408 | loss 0.0909
+2026-12-07 16:40:23,060 | INFO | epoch 12 | batch 401/408 | loss 0.1132
+2026-12-07 16:42:14,745 | INFO | EPOCH 12 | train loss 0.0823 acc 0.9336 f1 0.7753 | val loss 0.0733 acc 0.9399 f1 0.8127 | lr 3.00e-04
+2026-12-07 16:42:22,593 | INFO | epoch 13 | batch 1/408 | loss 0.0587
+2026-12-07 16:43:26,007 | INFO | epoch 13 | batch 51/408 | loss 0.0852
+2026-12-07 16:44:31,956 | INFO | epoch 13 | batch 101/408 | loss 0.0921
+2026-12-07 16:45:36,047 | INFO | epoch 13 | batch 151/408 | loss 0.0713
+2026-12-07 16:46:39,059 | INFO | epoch 13 | batch 201/408 | loss 0.0877
+2026-12-07 16:47:41,759 | INFO | epoch 13 | batch 251/408 | loss 0.0535
+2026-12-07 16:48:47,478 | INFO | epoch 13 | batch 301/408 | loss 0.1208
+2026-12-07 16:49:50,008 | INFO | epoch 13 | batch 351/408 | loss 0.0861
+2026-12-07 16:50:53,980 | INFO | epoch 13 | batch 401/408 | loss 0.0976
+2026-12-07 16:52:39,783 | INFO | EPOCH 13 | train loss 0.0800 acc 0.9359 f1 0.7827 | val loss 0.0697 acc 0.9459 f1 0.8132 | lr 3.00e-04
+2026-12-07 16:52:49,381 | INFO | epoch 14 | batch 1/408 | loss 0.1491
+2026-12-07 16:53:49,195 | INFO | epoch 14 | batch 51/408 | loss 0.0900
+2026-12-07 16:54:48,982 | INFO | epoch 14 | batch 101/408 | loss 0.0648
+2026-12-07 16:55:48,570 | INFO | epoch 14 | batch 151/408 | loss 0.1143
+2026-12-07 16:56:48,520 | INFO | epoch 14 | batch 201/408 | loss 0.1220
+2026-12-07 16:57:48,934 | INFO | epoch 14 | batch 251/408 | loss 0.1285
+2026-12-07 16:58:47,718 | INFO | epoch 14 | batch 301/408 | loss 0.0523
+2026-12-07 16:59:47,099 | INFO | epoch 14 | batch 351/408 | loss 0.0540
+2026-12-07 17:00:45,749 | INFO | epoch 14 | batch 401/408 | loss 0.1261
+2026-12-07 17:02:30,697 | INFO | EPOCH 14 | train loss 0.0797 acc 0.9353 f1 0.7822 | val loss 0.0750 acc 0.9370 f1 0.8022 | lr 3.00e-04
+2026-12-07 17:02:37,796 | INFO | epoch 15 | batch 1/408 | loss 0.1480
+2026-12-07 17:03:35,770 | INFO | epoch 15 | batch 51/408 | loss 0.0492
+2026-12-07 17:04:34,558 | INFO | epoch 15 | batch 101/408 | loss 0.0831
+2026-12-07 17:05:33,577 | INFO | epoch 15 | batch 151/408 | loss 0.0806
+2026-12-07 17:06:31,073 | INFO | epoch 15 | batch 201/408 | loss 0.0663
+2026-12-07 17:07:29,291 | INFO | epoch 15 | batch 251/408 | loss 0.1236
+2026-12-07 17:08:28,313 | INFO | epoch 15 | batch 301/408 | loss 0.0857
+2026-12-07 17:09:26,883 | INFO | epoch 15 | batch 351/408 | loss 0.0590
+2026-12-07 17:10:26,200 | INFO | epoch 15 | batch 401/408 | loss 0.0886
+2026-12-07 17:12:10,041 | INFO | EPOCH 15 | train loss 0.0782 acc 0.9370 f1 0.7857 | val loss 0.0730 acc 0.9502 f1 0.8154 | lr 3.00e-04
+2026-12-07 17:12:18,999 | INFO | epoch 16 | batch 1/408 | loss 0.0340
+2026-12-07 17:13:15,994 | INFO | epoch 16 | batch 51/408 | loss 0.0889
+2026-12-07 17:14:13,152 | INFO | epoch 16 | batch 101/408 | loss 0.0577
+2026-12-07 17:15:11,678 | INFO | epoch 16 | batch 151/408 | loss 0.0664
+2026-12-07 17:16:10,208 | INFO | epoch 16 | batch 201/408 | loss 0.0494
+2026-12-07 17:17:08,114 | INFO | epoch 16 | batch 251/408 | loss 0.0673
+2026-12-07 17:18:06,485 | INFO | epoch 16 | batch 301/408 | loss 0.0824
+2026-12-07 17:19:04,936 | INFO | epoch 16 | batch 351/408 | loss 0.0713
+2026-12-07 17:20:03,345 | INFO | epoch 16 | batch 401/408 | loss 0.0720
+2026-12-07 17:21:49,235 | INFO | EPOCH 16 | train loss 0.0762 acc 0.9387 f1 0.7941 | val loss 0.0661 acc 0.9459 f1 0.8231 | lr 3.00e-04
+2026-12-07 17:21:56,627 | INFO | epoch 17 | batch 1/408 | loss 0.0717
+2026-12-07 17:22:54,559 | INFO | epoch 17 | batch 51/408 | loss 0.1260
+2026-12-07 17:23:52,878 | INFO | epoch 17 | batch 101/408 | loss 0.1002
+2026-12-07 17:24:51,317 | INFO | epoch 17 | batch 151/408 | loss 0.1098
+2026-12-07 17:25:49,513 | INFO | epoch 17 | batch 201/408 | loss 0.0582
+2026-12-07 17:26:46,708 | INFO | epoch 17 | batch 251/408 | loss 0.1133
+2026-12-07 17:27:44,884 | INFO | epoch 17 | batch 301/408 | loss 0.0910
+2026-12-07 17:28:42,644 | INFO | epoch 17 | batch 351/408 | loss 0.1282
+2026-12-07 17:29:41,269 | INFO | epoch 17 | batch 401/408 | loss 0.0769
+2026-12-07 17:31:27,536 | INFO | EPOCH 17 | train loss 0.0741 acc 0.9410 f1 0.8016 | val loss 0.0820 acc 0.9288 f1 0.7740 | lr 3.00e-04
+2026-12-07 17:31:37,226 | INFO | epoch 18 | batch 1/408 | loss 0.1022
+2026-12-07 17:32:34,632 | INFO | epoch 18 | batch 51/408 | loss 0.0783
+2026-12-07 17:33:31,189 | INFO | epoch 18 | batch 101/408 | loss 0.1069
+2026-12-07 17:34:29,551 | INFO | epoch 18 | batch 151/408 | loss 0.0557
+2026-12-07 17:35:27,987 | INFO | epoch 18 | batch 201/408 | loss 0.1161
+2026-12-07 17:36:26,531 | INFO | epoch 18 | batch 251/408 | loss 0.0727
+2026-12-07 17:37:24,754 | INFO | epoch 18 | batch 301/408 | loss 0.0677
+2026-12-07 17:38:23,692 | INFO | epoch 18 | batch 351/408 | loss 0.0717
+2026-12-07 17:39:21,952 | INFO | epoch 18 | batch 401/408 | loss 0.0527
+2026-12-07 17:41:05,086 | INFO | EPOCH 18 | train loss 0.0737 acc 0.9411 f1 0.8025 | val loss 0.0675 acc 0.9457 f1 0.8317 | lr 3.00e-04
+2026-12-07 17:41:12,232 | INFO | epoch 19 | batch 1/408 | loss 0.1057
+2026-12-07 17:42:10,644 | INFO | epoch 19 | batch 51/408 | loss 0.1002
+2026-12-07 17:43:09,511 | INFO | epoch 19 | batch 101/408 | loss 0.0752
+2026-12-07 17:44:08,659 | INFO | epoch 19 | batch 151/408 | loss 0.0738
+2026-12-07 17:45:07,347 | INFO | epoch 19 | batch 201/408 | loss 0.0507
+2026-12-07 17:46:06,340 | INFO | epoch 19 | batch 251/408 | loss 0.0789
+2026-12-07 17:47:05,504 | INFO | epoch 19 | batch 301/408 | loss 0.0681
+2026-12-07 17:48:04,595 | INFO | epoch 19 | batch 351/408 | loss 0.0685
+2026-12-07 17:49:01,906 | INFO | epoch 19 | batch 401/408 | loss 0.0646
+2026-12-07 17:50:46,388 | INFO | EPOCH 19 | train loss 0.0728 acc 0.9419 f1 0.8084 | val loss 0.0691 acc 0.9465 f1 0.8001 | lr 3.00e-04
+2026-12-07 17:50:53,438 | INFO | epoch 20 | batch 1/408 | loss 0.1216
+2026-12-07 17:51:51,298 | INFO | epoch 20 | batch 51/408 | loss 0.0361
+2026-12-07 17:52:50,017 | INFO | epoch 20 | batch 101/408 | loss 0.0931
+2026-12-07 17:53:48,815 | INFO | epoch 20 | batch 151/408 | loss 0.0618
+2026-12-07 17:54:45,994 | INFO | epoch 20 | batch 201/408 | loss 0.0687
+2026-12-07 17:55:44,885 | INFO | epoch 20 | batch 251/408 | loss 0.0559
+2026-12-07 17:56:43,121 | INFO | epoch 20 | batch 301/408 | loss 0.0753
+2026-12-07 17:57:41,745 | INFO | epoch 20 | batch 351/408 | loss 0.0422
+2026-12-07 17:58:40,013 | INFO | epoch 20 | batch 401/408 | loss 0.0745
+2026-12-07 18:00:27,867 | INFO | EPOCH 20 | train loss 0.0724 acc 0.9418 f1 0.8043 | val loss 0.0653 acc 0.9455 f1 0.8372 | lr 3.00e-04
+2026-12-07 18:00:37,667 | INFO | epoch 21 | batch 1/408 | loss 0.0881
+2026-12-07 18:01:35,809 | INFO | epoch 21 | batch 51/408 | loss 0.0674
+2026-12-07 18:02:33,682 | INFO | epoch 21 | batch 101/408 | loss 0.1239
+2026-12-07 18:03:30,939 | INFO | epoch 21 | batch 151/408 | loss 0.0462
+2026-12-07 18:04:29,565 | INFO | epoch 21 | batch 201/408 | loss 0.0789
+2026-12-07 18:05:27,838 | INFO | epoch 21 | batch 251/408 | loss 0.1134
+2026-12-07 18:06:26,411 | INFO | epoch 21 | batch 301/408 | loss 0.0392
+2026-12-07 18:07:25,025 | INFO | epoch 21 | batch 351/408 | loss 0.0307
+2026-12-07 18:08:23,442 | INFO | epoch 21 | batch 401/408 | loss 0.0562
+2026-12-07 18:10:07,148 | INFO | EPOCH 21 | train loss 0.0701 acc 0.9437 f1 0.8136 | val loss 0.0656 acc 0.9473 f1 0.8173 | lr 3.00e-04
+2026-12-07 18:10:14,675 | INFO | epoch 22 | batch 1/408 | loss 0.0865
+2026-12-07 18:11:13,386 | INFO | epoch 22 | batch 51/408 | loss 0.0816
+2026-12-07 18:12:11,830 | INFO | epoch 22 | batch 101/408 | loss 0.0667
+2026-12-07 18:13:10,505 | INFO | epoch 22 | batch 151/408 | loss 0.0585
+2026-12-07 18:14:09,315 | INFO | epoch 22 | batch 201/408 | loss 0.1043
+2026-12-07 18:15:07,611 | INFO | epoch 22 | batch 251/408 | loss 0.0530
+2026-12-07 18:16:05,755 | INFO | epoch 22 | batch 301/408 | loss 0.0670
+2026-12-07 18:17:04,094 | INFO | epoch 22 | batch 351/408 | loss 0.0959
+2026-12-07 18:18:01,596 | INFO | epoch 22 | batch 401/408 | loss 0.0676
+2026-12-07 18:19:46,738 | INFO | EPOCH 22 | train loss 0.0676 acc 0.9460 f1 0.8212 | val loss 0.0653 acc 0.9504 f1 0.8283 | lr 3.00e-04
+2026-12-07 18:19:54,080 | INFO | epoch 23 | batch 1/408 | loss 0.0381
+2026-12-07 18:20:51,480 | INFO | epoch 23 | batch 51/408 | loss 0.1042
+2026-12-07 18:21:49,483 | INFO | epoch 23 | batch 101/408 | loss 0.0410
+2026-12-07 18:22:46,804 | INFO | epoch 23 | batch 151/408 | loss 0.0543
+2026-12-07 18:23:44,634 | INFO | epoch 23 | batch 201/408 | loss 0.0504
+2026-12-07 18:24:43,024 | INFO | epoch 23 | batch 251/408 | loss 0.0437
+2026-12-07 18:25:41,103 | INFO | epoch 23 | batch 301/408 | loss 0.1073
+2026-12-07 18:26:40,127 | INFO | epoch 23 | batch 351/408 | loss 0.0463
+2026-12-07 18:27:38,308 | INFO | epoch 23 | batch 401/408 | loss 0.0951
+2026-12-07 18:29:22,904 | INFO | EPOCH 23 | train loss 0.0686 acc 0.9450 f1 0.8196 | val loss 0.0721 acc 0.9443 f1 0.8177 | lr 3.00e-04
+2026-12-07 18:29:29,884 | INFO | epoch 24 | batch 1/408 | loss 0.0478
+2026-12-07 18:30:28,328 | INFO | epoch 24 | batch 51/408 | loss 0.0480
+2026-12-07 18:31:28,024 | INFO | epoch 24 | batch 101/408 | loss 0.0505
+2026-12-07 18:32:27,414 | INFO | epoch 24 | batch 151/408 | loss 0.1081
+2026-12-07 18:33:26,881 | INFO | epoch 24 | batch 201/408 | loss 0.0396
+2026-12-07 18:34:25,939 | INFO | epoch 24 | batch 251/408 | loss 0.0670
+2026-12-07 18:35:25,348 | INFO | epoch 24 | batch 301/408 | loss 0.0375
+2026-12-07 18:36:24,823 | INFO | epoch 24 | batch 351/408 | loss 0.1410
+2026-12-07 18:37:24,224 | INFO | epoch 24 | batch 401/408 | loss 0.0485
+2026-12-07 18:39:06,833 | INFO | EPOCH 24 | train loss 0.0686 acc 0.9449 f1 0.8181 | val loss 0.0655 acc 0.9488 f1 0.8264 | lr 3.00e-04
+2026-12-07 18:39:13,889 | INFO | epoch 25 | batch 1/408 | loss 0.0668
+2026-12-07 18:40:11,683 | INFO | epoch 25 | batch 51/408 | loss 0.0367
+2026-12-07 18:41:09,877 | INFO | epoch 25 | batch 101/408 | loss 0.0427
+2026-12-07 18:42:07,859 | INFO | epoch 25 | batch 151/408 | loss 0.0812
+2026-12-07 18:43:06,410 | INFO | epoch 25 | batch 201/408 | loss 0.0316
+2026-12-07 18:44:02,001 | INFO | epoch 25 | batch 251/408 | loss 0.0556
+2026-12-07 18:45:00,406 | INFO | epoch 25 | batch 301/408 | loss 0.0287
+2026-12-07 18:45:58,263 | INFO | epoch 25 | batch 351/408 | loss 0.0424
+2026-12-07 18:46:56,247 | INFO | epoch 25 | batch 401/408 | loss 0.0577
+2026-12-07 18:48:42,804 | INFO | EPOCH 25 | train loss 0.0602 acc 0.9508 f1 0.8400 | val loss 0.0558 acc 0.9558 f1 0.8566 | lr 3.00e-05
+2026-12-07 18:48:51,902 | INFO | epoch 26 | batch 1/408 | loss 0.0581
+2026-12-07 18:49:51,023 | INFO | epoch 26 | batch 51/408 | loss 0.0405
+2026-12-07 18:50:49,944 | INFO | epoch 26 | batch 101/408 | loss 0.0613
+2026-12-07 18:51:48,434 | INFO | epoch 26 | batch 151/408 | loss 0.0439
+2026-12-07 18:52:47,515 | INFO | epoch 26 | batch 201/408 | loss 0.0343
+2026-12-07 18:53:46,195 | INFO | epoch 26 | batch 251/408 | loss 0.0537
+2026-12-07 18:54:44,814 | INFO | epoch 26 | batch 301/408 | loss 0.0643
+2026-12-07 18:55:43,469 | INFO | epoch 26 | batch 351/408 | loss 0.0295
+2026-12-07 18:56:41,872 | INFO | epoch 26 | batch 401/408 | loss 0.0604
+2026-12-07 18:58:26,825 | INFO | EPOCH 26 | train loss 0.0573 acc 0.9533 f1 0.8483 | val loss 0.0552 acc 0.9558 f1 0.8606 | lr 3.00e-05
+2026-12-07 18:58:35,311 | INFO | epoch 27 | batch 1/408 | loss 0.0433
+2026-12-07 18:59:35,881 | INFO | epoch 27 | batch 51/408 | loss 0.0534
+2026-12-07 19:00:35,097 | INFO | epoch 27 | batch 101/408 | loss 0.0535
+2026-12-07 19:01:34,079 | INFO | epoch 27 | batch 151/408 | loss 0.0598
+2026-12-07 19:02:32,631 | INFO | epoch 27 | batch 201/408 | loss 0.0751
+2026-12-07 19:03:32,180 | INFO | epoch 27 | batch 251/408 | loss 0.0385
+2026-12-07 19:04:31,535 | INFO | epoch 27 | batch 301/408 | loss 0.0680
+2026-12-07 19:05:31,000 | INFO | epoch 27 | batch 351/408 | loss 0.0541
+2026-12-07 19:06:30,965 | INFO | epoch 27 | batch 401/408 | loss 0.0996
+2026-12-07 19:08:16,824 | INFO | EPOCH 27 | train loss 0.0564 acc 0.9534 f1 0.8509 | val loss 0.0548 acc 0.9566 f1 0.8594 | lr 3.00e-05
+2026-12-07 19:08:23,918 | INFO | epoch 28 | batch 1/408 | loss 0.0465
+2026-12-07 19:09:24,887 | INFO | epoch 28 | batch 51/408 | loss 0.0462
+2026-12-07 19:10:23,252 | INFO | epoch 28 | batch 101/408 | loss 0.0382
+2026-12-07 19:11:22,251 | INFO | epoch 28 | batch 151/408 | loss 0.0877
+2026-12-07 19:12:21,874 | INFO | epoch 28 | batch 201/408 | loss 0.0228
+2026-12-07 19:13:24,001 | INFO | epoch 28 | batch 251/408 | loss 0.0328
+2026-12-07 19:14:26,602 | INFO | epoch 28 | batch 301/408 | loss 0.0561
+2026-12-07 19:15:28,998 | INFO | epoch 28 | batch 351/408 | loss 0.0569
+2026-12-07 19:16:32,694 | INFO | epoch 28 | batch 401/408 | loss 0.0413
+2026-12-07 19:18:18,730 | INFO | EPOCH 28 | train loss 0.0552 acc 0.9546 f1 0.8532 | val loss 0.0551 acc 0.9575 f1 0.8603 | lr 3.00e-05
+2026-12-07 19:18:25,936 | INFO | epoch 29 | batch 1/408 | loss 0.0386
+2026-12-07 19:19:28,412 | INFO | epoch 29 | batch 51/408 | loss 0.1004
+2026-12-07 19:20:30,186 | INFO | epoch 29 | batch 101/408 | loss 0.0648
+2026-12-07 19:21:35,769 | INFO | epoch 29 | batch 151/408 | loss 0.0843
+2026-12-07 19:22:38,037 | INFO | epoch 29 | batch 201/408 | loss 0.0253
+2026-12-07 19:23:40,468 | INFO | epoch 29 | batch 251/408 | loss 0.0465
+2026-12-07 19:24:42,551 | INFO | epoch 29 | batch 301/408 | loss 0.0666
+2026-12-07 19:25:44,459 | INFO | epoch 29 | batch 351/408 | loss 0.0559
+2026-12-07 19:26:48,102 | INFO | epoch 29 | batch 401/408 | loss 0.0582
+2026-12-07 19:28:33,694 | INFO | EPOCH 29 | train loss 0.0557 acc 0.9547 f1 0.8548 | val loss 0.0550 acc 0.9575 f1 0.8608 | lr 3.00e-05
+2026-12-07 19:28:44,320 | INFO | epoch 30 | batch 1/408 | loss 0.0329
+2026-12-07 19:29:52,730 | INFO | epoch 30 | batch 51/408 | loss 0.0719
+2026-12-07 19:30:54,542 | INFO | epoch 30 | batch 101/408 | loss 0.0497
+2026-12-07 19:31:56,200 | INFO | epoch 30 | batch 151/408 | loss 0.0863
+2026-12-07 19:32:58,012 | INFO | epoch 30 | batch 201/408 | loss 0.0496
+2026-12-07 19:34:00,202 | INFO | epoch 30 | batch 251/408 | loss 0.0374
+2026-12-07 19:35:03,486 | INFO | epoch 30 | batch 301/408 | loss 0.0439
+2026-12-07 19:36:06,589 | INFO | epoch 30 | batch 351/408 | loss 0.0352
+2026-12-07 19:37:08,065 | INFO | epoch 30 | batch 401/408 | loss 0.0907
+2026-12-07 19:38:52,506 | INFO | EPOCH 30 | train loss 0.0546 acc 0.9556 f1 0.8577 | val loss 0.0557 acc 0.9575 f1 0.8637 | lr 3.00e-05
+2026-12-07 19:38:52,674 | INFO | FINAL {"hparam/best_val_f1": 0.8636569987646266, "hparam/best_epoch": 30.0, "hparam/final_val_loss": 0.0557097263247681, "hparam/final_val_acc": 0.9574835896492004}
