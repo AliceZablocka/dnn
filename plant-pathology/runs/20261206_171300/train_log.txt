@@ -1,9 +1,0 @@
-2026-12-06 17:13:00,521 | INFO | Run dir: C:\Users\tomek\PycharmProjects\dnn\plant-pathology\runs\20261206_171300
-2026-12-06 17:13:00,521 | INFO | HPARAMS {"batch_size": 32, "num_workers": 2, "num_epochs": 15, "learning_rate": 0.0003, "weight_decay": 0.0001, "patience": 3, "dropout": 0.5, "seed": 42, "input_size": "224x224", "device": "cuda", "optimizer": "AdamW", "scheduler": "ReduceLROnPlateau", "loss": "BCEWithLogitsLoss(pos_weight)"}
-2026-12-06 17:13:13,727 | INFO | epoch 1 | batch 1/408 | loss 0.6527
-2026-12-06 17:14:18,637 | INFO | epoch 1 | batch 51/408 | loss 0.2265
-2026-12-06 17:15:27,668 | INFO | epoch 1 | batch 101/408 | loss 0.2446
-2026-12-06 17:16:26,405 | INFO | epoch 1 | batch 151/408 | loss 0.2334
-2026-12-06 17:17:33,963 | INFO | epoch 1 | batch 201/408 | loss 0.2252
-2026-12-06 17:18:50,886 | INFO | epoch 1 | batch 251/408 | loss 0.2313
-2026-12-06 17:20:15,496 | INFO | epoch 1 | batch 301/408 | loss 0.2493

@@ -1,7 +1,7 @@
 {
   "batch_size": 32,
   "num_workers": 2,
-  "num_epochs": 15,
+  "num_epochs": 30,
   "learning_rate": 0.0003,
   "weight_decay": 0.0001,
   "patience": 3,

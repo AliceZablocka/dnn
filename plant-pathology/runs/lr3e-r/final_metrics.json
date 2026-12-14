@@ -1,0 +1,6 @@
+{
+  "hparam/best_val_f1": 0.8636569987646266,
+  "hparam/best_epoch": 30.0,
+  "hparam/final_val_loss": 0.0557097263247681,
+  "hparam/final_val_acc": 0.9574835896492004
+}
